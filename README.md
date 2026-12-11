@@ -158,7 +158,7 @@ Notas:
 
 Plasma 6 carga la pantalla de bloqueo desde un paquete de *shell*, no desde el tema global.
 Este tema instala uno propio, `org.zoroark.hisui.lockscreen`, que es una copia de la de
-Plasma 6.7.5 con el reloj cambiado (`ZoroarkClock.qml`) y un degradado en `LockScreenUi.qml`.
+Plasma 6.8.4 con el reloj cambiado (`ZoroarkClock.qml`) y un degradado en `LockScreenUi.qml`.
 
 Para que el bloqueador lo use sin que plasmashell cambie de shell, se le pasa
 `PLASMA_DEFAULT_SHELL` solo al servicio de KWin, que es quien lanza el bloqueador:
